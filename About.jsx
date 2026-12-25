@@ -55,7 +55,6 @@ export default function About() {
 
         <div>
           <strong>Learning by building</strong>
-
           <p>
             Each page has a clear purpose, and the shared
             navigation makes moving around the app straightforward.
